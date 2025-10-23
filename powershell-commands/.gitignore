@@ -1,0 +1,34 @@
+
+# PowerShell compiled files
+*.ps1xml
+*.psm1
+*.psd1
+*.dll
+*.exe
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Package management
+Modules/
+Packages/
+
+# User-specific files
+*.user
+*.suo
+
+# Editor folders
+.vscode/
+.idea/
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# PowerShell history
+ConsoleHost_history.txt
+
+# Test results
+TestResults/
